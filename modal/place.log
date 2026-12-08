@@ -1,0 +1,96 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/ts5789/main/ap-AO1MXdxxhu44qJSyZMxr3V
+✓ Created objects.
+├── ✓ Uploaded 
+│   /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/f1/modal/placerec.py
+├── ✓ Created Function train.
+└── ✓ Created Function Emb.*.
+classes 4935
+frames 608370 classes used 3433
+Downloading: "https://github.com/facebookresearch/dinov2/zipball/main" to /root/.cache/torch/hub/main.zip
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+Downloading: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth" to /root/.cache/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth
+
+[1A  0%|          | 0.00/330M [00:00<?, ?B/s]
+[1A  7%|▋         | 21.5M/330M [00:00<00:01, 225MB/s]
+[1A 13%|█▎        | 43.0M/330M [00:00<00:01, 219MB/s]
+[1A 19%|█▉        | 63.9M/330M [00:00<00:01, 217MB/s]
+[1A 26%|██▌       | 85.6M/330M [00:00<00:01, 221MB/s]
+[1A 33%|███▎      | 108M/330M [00:00<00:01, 227MB/s] 
+[1A 39%|███▉      | 130M/330M [00:00<00:00, 223MB/s]
+[1A 46%|████▌     | 151M/330M [00:00<00:00, 211MB/s]
+[1A 52%|█████▏    | 172M/330M [00:00<00:00, 203MB/s]
+[1A 58%|█████▊    | 191M/330M [00:00<00:00, 200MB/s]
+[1A 64%|██████▎   | 210M/330M [00:01<00:00, 196MB/s]
+[1A 69%|██████▉   | 229M/330M [00:01<00:00, 194MB/s]
+[1A 75%|███████▌  | 248M/330M [00:01<00:00, 196MB/s]
+[1A 81%|████████  | 267M/330M [00:01<00:00, 196MB/s]
+[1A 87%|████████▋ | 286M/330M [00:01<00:00, 199MB/s]
+[1A 93%|█████████▎| 306M/330M [00:01<00:00, 199MB/s]
+[1A 99%|█████████▉| 326M/330M [00:01<00:00, 205MB/s]
+[1A100%|██████████| 330M/330M [00:01<00:00, 206MB/s]
+/root/placerec.py:89: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  print(ep, st, steps, round(float(loss), 3), round(acc, 3), round(time.time() - t0), flush=True)
+0 500 9375 9.284 0.469 201
+0 1000 9375 7.817 0.562 401
+0 1500 9375 6.838 0.656 602
+0 2000 9375 5.962 0.672 802
+0 2500 9375 4.937 0.703 1003
+0 3000 9375 4.937 0.703 1203
+0 3500 9375 5.794 0.719 1404
+0 4000 9375 4.176 0.75 1605
+0 4500 9375 5.744 0.672 1805
+1 5000 9375 3.475 0.797 2011
+[modal-client] 2026-12-07T16:07:55+0000 Received a cancellation signal while processing input ('in-01M98J3MFTS7A0RKPZMXB5PTWD:1796657500668-0',)
+[modal-client] 2026-12-07T16:07:56+0000 Successfully canceled input ('in-01M98J3MFTS7A0RKPZMXB5PTWD:1796657500668-0',)
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/f1/modal/placerec.py:1 │
+│ 34 in main                                                                   │
+│                                                                              │
+│   133 │   print("classes", o)                                                │
+│ ❱ 134 │   print(train.remote(ho, labels, o, epochs, per_epoch))              │
+│   135 │   e = Emb()                                                          │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/modal/_object.py:49 in wrapped                                  │
+│                                                                              │
+│    48 │   │   await self.hydrate()                                           │
+│ ❱  49 │   │   return await method(self, *args, **kwargs)                     │
+│    50                                                                        │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/modal/_functions.py:2106 in remote                              │
+│                                                                              │
+│   2105 │   │                                                                 │
+│ ❱ 2106 │   │   return await self._call_function(args, kwargs)                │
+│   2107                                                                       │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/modal/_functions.py:2041 in _call_function                      │
+│                                                                              │
+│   2040 │   │                                                                 │
+│ ❱ 2041 │   │   return await invocation.run_function()                        │
+│   2042                                                                       │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/modal/_functions.py:434 in run_function                         │
+│                                                                              │
+│    433 │   │   │   if await_response.output.result.status in TERMINAL_STATUS │
+│ ❱  434 │   │   │   │   return await _process_result(                         │
+│    435 │   │   │   │   │   await_response.output.result, await_response.outp │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/modal/_utils/function_utils.py:597 in _process_result           │
+│                                                                              │
+│   596 │   │                                                                  │
+│ ❱ 597 │   │   raise RemoteError(result.exception)                            │
+│   598                                                                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+RemoteError: Function call was cancelled by user or a failure.

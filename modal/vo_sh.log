@@ -1,0 +1,19 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/ts5789/main/ap-6QGfvWS9jlChs3NQFWqCjU
+✓ Created objects.
+├── ✓ Uploaded 
+│   /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/f1/modal/vo.py
+├── ✓ Created Function train.
+└── ✓ Created Function infer.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1305, 1305, 1305, 1305, 1305, 1305, 1305, 1305]
+[modal-client] 2026-12-07T01:47:25-0500 Timed out waiting for final app logs.
+✓ App completed. View run at 
+https://modal.com/apps/ts5789/main/ap-6QGfvWS9jlChs3NQFWqCjU

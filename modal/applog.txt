@@ -1,0 +1,44 @@
+Building image im-jWKd9ESrGtTieQstnTB15I
+
+=> Step 0: FROM base
+
+=> Step 1: ENV HF_XET_HIGH_PERFORMANCE=1
+Saving image...
+Image saved, took 1.32s
+
+Built image im-jWKd9ESrGtTieQstnTB15I in 2.07s
+
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[modal-client] 2026-12-07T03:45:54+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=92.48, time_since_heartbeat_success=92.48, error=ConnectionError('Deadline exceeded'))
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 1000, in handle_input_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 189, in run_input_sync
+    values = io_context.call_function_sync()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/container_io_manager.py", line 275, in call_function_sync
+    expected_value_or_values = self.finalized_function.callable(*args, **kwargs)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/dl2.py", line 12, in dl
+    p = hf_hub_download("pxndey/csgy6643-p5", fn, repo_type="dataset", local_dir="/data/raw")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/huggingface_hub/utils/_http.py", line 277, in _inner
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 1039, in hf_hub_download
+    return _hf_hub_download_to_local_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 1538, in _hf_hub_download_to_local_dir
+    _download_to_tmp_and_move(
+  File "/usr/local/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 2056, in _download_to_tmp_and_move
+    xet_get(
+  File "/usr/local/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 590, in xet_get
+    with session.new_file_download_group(
+RuntimeError: Task error: File reconstruction error: CAS Client Error: Request middleware error: error sending request for url (https://us.aws.cdn.hf.co/xorbs/default/b65276a9a79adaa53657fa5f3006e71b25c9ca01eb95667f041e05b0b3ab28b2)
+[modal-client] 2026-12-07T03:48:31+0000 Received a cancellation signal while processing input ('in-01M979DHFEMF1SK3ST5WJB66SX:1796614833647-0',)
+[modal-client] 2026-12-07T03:48:31+0000 Successfully canceled input ('in-01M979DHFEMF1SK3ST5WJB66SX:1796614833647-0',)
+Runner failed with exception: Runner has been shutting down for too long (grace period: 30 seconds)

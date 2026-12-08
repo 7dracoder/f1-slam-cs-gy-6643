@@ -1,0 +1,15 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/ts5789/main/ap-IIPprSFRbvF2EUFfxsqVNd
+✓ Created objects.
+├── ✓ Uploaded 
+│   /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/f1/modal/extract.py
+├── ✓ Created Function index.
+├── ✓ Created Function scan.
+├── ✓ Created Function fastindex.
+└── ✓ Created Function extract.
+153 chunks
+Container terminated due to preemption. For more details, see https://modal.com/docs/guide/preemption
+done 15240
+✓ App completed. View run at 
+https://modal.com/apps/ts5789/main/ap-IIPprSFRbvF2EUFfxsqVNd

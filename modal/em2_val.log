@@ -1,0 +1,279 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/ts5789/main/ap-euBPL6ULFAzc3GLz7WbrR5
+✓ Created objects.
+├── ✓ Uploaded 
+│   /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/f1/modal/embed2.py
+└── ✓ Created Function Emb.*.
+106
+Downloading: "https://github.com/facebookresearch/dinov2/zipball/main" to /root/.cache/torch/hub/main.zip
+Downloading: "https://github.com/facebookresearch/dinov2/zipball/main" to /root/.cache/torch/hub/main.zip
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+Downloading: "https://github.com/facebookresearch/dinov2/zipball/main" to /root/.cache/torch/hub/main.zip
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+Downloading: "https://github.com/facebookresearch/dinov2/zipball/main" to /root/.cache/torch/hub/main.zip
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+Downloading: "https://github.com/facebookresearch/dinov2/zipball/main" to /root/.cache/torch/hub/main.zip
+Downloading: "https://github.com/facebookresearch/dinov2/zipball/main" to /root/.cache/torch/hub/main.zip
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+Downloading: "https://github.com/facebookresearch/dinov2/zipball/main" to /root/.cache/torch/hub/main.zip
+Downloading: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth" to /root/.cache/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth
+Downloading: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth" to /root/.cache/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+
+[1A  0%|          | 0.00/330M [00:00<?, ?B/s]
+[1A  0%|          | 0.00/330M [00:00<?, ?B/s]/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+
+[1A  2%|▏         | 6.38M/330M [00:00<00:05, 66.5MB/s]
+[1A  4%|▍         | 14.5M/330M [00:00<00:02, 151MB/s]
+[1A  6%|▌         | 19.9M/330M [00:00<00:02, 110MB/s] /root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+
+[1A 10%|▉         | 32.6M/330M [00:00<00:01, 173MB/s]/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+
+[1A  9%|▉         | 31.4M/330M [00:00<00:02, 114MB/s]
+Downloading: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth" to /root/.cache/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth
+[1A 15%|█▍        | 49.2M/330M [00:00<00:01, 149MB/s]
+Downloading: "https://github.com/facebookresearch/dinov2/zipball/main" to /root/.cache/torch/hub/main.zip
+[1A 14%|█▎        | 44.9M/330M [00:00<00:02, 125MB/s]
+[1A 19%|█▉        | 63.9M/330M [00:00<00:01, 141MB/s]
+[1A  0%|          | 0.00/330M [00:00<?, ?B/s]
+[1A 17%|█▋        | 57.8M/330M [00:00<00:02, 128MB/s]
+[1A 22%|██▏       | 71.5M/330M [00:00<00:02, 133MB/s]
+[1A  4%|▎         | 11.9M/330M [00:00<00:02, 124MB/s]
+[1A 23%|██▎       | 77.6M/330M [00:00<00:01, 138MB/s]
+[1A 26%|██▌       | 84.2M/330M [00:00<00:01, 133MB/s]
+[1A  8%|▊         | 25.0M/330M [00:00<00:02, 132MB/s]
+[1A 28%|██▊       | 90.9M/330M [00:00<00:01, 136MB/s]
+[1A 32%|███▏      | 104M/330M [00:00<00:01, 137MB/s] 
+[1A 29%|██▉       | 97.0M/330M [00:00<00:01, 133MB/s]
+[1A 12%|█▏        | 38.5M/330M [00:00<00:02, 136MB/s]
+[1A 36%|███▌      | 117M/330M [00:00<00:01, 136MB/s]
+Downloading: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth" to /root/.cache/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth
+[1A 33%|███▎      | 111M/330M [00:00<00:01, 136MB/s] 
+[1A 16%|█▌        | 51.8M/330M [00:00<00:02, 137MB/s]
+[1A 40%|███▉      | 131M/330M [00:00<00:01, 139MB/s]/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+
+[1A 37%|███▋      | 124M/330M [00:01<00:01, 135MB/s]
+[1A  0%|          | 0.00/330M [00:00<?, ?B/s]/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+
+[1A 20%|█▉        | 65.1M/330M [00:00<00:02, 138MB/s]
+[1A 44%|████▍     | 145M/330M [00:01<00:01, 140MB/s]
+[1A 41%|████▏     | 137M/330M [00:01<00:01, 136MB/s]
+[1A  4%|▍         | 12.8M/330M [00:00<00:02, 133MB/s]
+[1A 24%|██▎       | 78.4M/330M [00:00<00:01, 138MB/s]
+[1A 45%|████▌     | 150M/330M [00:01<00:01, 134MB/s]
+Downloading: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth" to /root/.cache/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth
+[1A 48%|████▊     | 159M/330M [00:01<00:01, 141MB/s]
+[1A  9%|▊         | 28.4M/330M [00:00<00:02, 150MB/s]
+Downloading: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth" to /root/.cache/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth
+[1A 28%|██▊       | 91.9M/330M [00:00<00:01, 139MB/s]
+[1A 49%|████▉     | 162M/330M [00:01<00:01, 133MB/s]
+[1A 13%|█▎        | 42.8M/330M [00:00<00:02, 149MB/s]
+[1A 53%|█████▎    | 177M/330M [00:01<00:01, 155MB/s]
+[1A 59%|█████▉    | 194M/330M [00:01<00:00, 164MB/s]
+[1A  0%|          | 0.00/330M [00:00<?, ?B/s]
+[1A 32%|███▏      | 106M/330M [00:00<00:01, 141MB/s] 
+[1A 36%|███▌      | 119M/330M [00:00<00:01, 138MB/s]
+[1A 53%|█████▎    | 175M/330M [00:01<00:01, 132MB/s]
+[1A  0%|          | 0.00/330M [00:00<?, ?B/s]
+[1A 17%|█▋        | 57.0M/330M [00:00<00:01, 147MB/s]
+[1A  2%|▏         | 7.38M/330M [00:00<00:04, 77.2MB/s]
+[1A 64%|██████▍   | 211M/330M [00:01<00:00, 166MB/s]
+[1A 57%|█████▋    | 188M/330M [00:01<00:01, 133MB/s]
+[1A 40%|████      | 132M/330M [00:01<00:01, 138MB/s]
+[1A  1%|▏         | 4.62M/330M [00:00<00:07, 48.0MB/s]
+[1A 21%|██▏       | 71.0M/330M [00:00<00:01, 145MB/s]
+[1A  6%|▋         | 21.1M/330M [00:00<00:02, 116MB/s] 
+Downloading: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth" to /root/.cache/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth
+[1A 69%|██████▉   | 229M/330M [00:01<00:00, 173MB/s]
+[1A 61%|██████    | 201M/330M [00:01<00:01, 133MB/s]
+[1A 26%|██▌       | 85.1M/330M [00:00<00:01, 146MB/s]
+[1A  4%|▍         | 13.0M/330M [00:00<00:04, 71.3MB/s]
+[1A 44%|████▍     | 146M/330M [00:01<00:01, 138MB/s]
+[1A 10%|█         | 34.4M/330M [00:00<00:02, 126MB/s]
+[1A 75%|███████▍  | 247M/330M [00:01<00:00, 177MB/s]
+[1A 65%|██████▍   | 214M/330M [00:01<00:00, 134MB/s]
+[1A 30%|███       | 100M/330M [00:00<00:01, 150MB/s] 
+[1A  8%|▊         | 25.4M/330M [00:00<00:03, 97.6MB/s]
+[1A 15%|█▍        | 48.0M/330M [00:00<00:02, 133MB/s]
+[1A 48%|████▊     | 159M/330M [00:01<00:01, 138MB/s]
+[1A  0%|          | 0.00/330M [00:00<?, ?B/s]
+[1A 69%|██████▊   | 227M/330M [00:01<00:00, 133MB/s]
+[1A 80%|████████  | 265M/330M [00:01<00:00, 181MB/s]
+[1A 35%|███▍      | 115M/330M [00:00<00:01, 149MB/s]
+[1A 12%|█▏        | 38.5M/330M [00:00<00:02, 113MB/s] 
+[1A 19%|█▉        | 62.0M/330M [00:00<00:02, 138MB/s]
+[1A  2%|▏         | 7.38M/330M [00:00<00:04, 76.8MB/s]
+[1A 52%|█████▏    | 173M/330M [00:01<00:01, 140MB/s]
+[1A 16%|█▌        | 52.2M/330M [00:00<00:02, 124MB/s]
+[1A 73%|███████▎  | 240M/330M [00:01<00:00, 133MB/s]
+[1A 39%|███▉      | 129M/330M [00:00<00:01, 149MB/s]
+[1A 86%|████████▌ | 283M/330M [00:01<00:00, 184MB/s]
+[1A  7%|▋         | 21.5M/330M [00:00<00:02, 118MB/s] 
+[1A 23%|██▎       | 75.1M/330M [00:00<00:01, 137MB/s]
+[1A 76%|███████▋  | 253M/330M [00:02<00:00, 134MB/s]
+[1A 44%|████▎     | 144M/330M [00:01<00:01, 151MB/s]
+[1A 57%|█████▋    | 188M/330M [00:01<00:01, 146MB/s]
+[1A 20%|██        | 66.5M/330M [00:00<00:02, 132MB/s]
+[1A 11%|█         | 35.5M/330M [00:00<00:02, 131MB/s]
+[1A 91%|█████████ | 301M/330M [00:01<00:00, 177MB/s]
+[1A 27%|██▋       | 88.2M/330M [00:00<00:01, 137MB/s]
+[1A 80%|████████  | 266M/330M [00:02<00:00, 135MB/s]
+[1A 50%|████▉     | 164M/330M [00:01<00:01, 168MB/s]
+[1A 24%|██▍       | 79.1M/330M [00:00<00:02, 130MB/s]
+[1A 15%|█▌        | 50.0M/330M [00:00<00:02, 139MB/s]
+[1A 31%|███       | 101M/330M [00:00<00:01, 135MB/s] 
+[1A 61%|██████    | 202M/330M [00:01<00:00, 144MB/s]
+[1A 65%|██████▌   | 216M/330M [00:01<00:00, 142MB/s]
+[1A 96%|█████████▌| 318M/330M [00:02<00:00, 166MB/s]100%|██████████| 330M/330M [00:02<00:00, 157MB/s]
+
+[1A 84%|████████▍ | 279M/330M [00:02<00:00, 135MB/s]
+[1A 55%|█████▌    | 183M/330M [00:01<00:00, 179MB/s]
+[1A 28%|██▊       | 92.8M/330M [00:00<00:01, 134MB/s]
+[1A 20%|█▉        | 64.9M/330M [00:00<00:01, 145MB/s]
+[1A 35%|███▍      | 115M/330M [00:00<00:01, 136MB/s]
+[1A 69%|██████▉   | 230M/330M [00:01<00:00, 142MB/s]
+[1A 89%|████████▊ | 292M/330M [00:02<00:00, 137MB/s]
+Downloading: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth" to /root/.cache/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth
+[1A 32%|███▏      | 106M/330M [00:00<00:01, 133MB/s] 
+[1A 61%|██████    | 200M/330M [00:01<00:00, 179MB/s]
+[1A 24%|██▍       | 79.1M/330M [00:00<00:01, 146MB/s]
+[1A 39%|███▊      | 128M/330M [00:01<00:01, 137MB/s]
+[1A 93%|█████████▎| 306M/330M [00:02<00:00, 140MB/s]
+[1A 74%|███████▎  | 243M/330M [00:01<00:00, 141MB/s]
+[1A 36%|███▌      | 119M/330M [00:01<00:01, 134MB/s]
+[1A 66%|██████▌   | 218M/330M [00:01<00:00, 174MB/s]
+[1A 28%|██▊       | 93.1M/330M [00:00<00:01, 146MB/s]
+[1A  0%|          | 0.00/330M [00:00<?, ?B/s]
+[1A 43%|████▎     | 141M/330M [00:01<00:01, 135MB/s]
+[1A 97%|█████████▋| 321M/330M [00:02<00:00, 143MB/s]
+[1A 78%|███████▊  | 257M/330M [00:01<00:00, 142MB/s]
+[1A 82%|████████▏ | 270M/330M [00:02<00:00, 141MB/s]
+[1A 40%|███▉      | 132M/330M [00:01<00:01, 136MB/s]
+[1A 71%|███████   | 234M/330M [00:01<00:00, 170MB/s]
+[1A  2%|▏         | 7.38M/330M [00:00<00:04, 76.2MB/s]
+[1A 32%|███▏      | 107M/330M [00:00<00:01, 141MB/s] 
+[1A 47%|████▋     | 154M/330M [00:01<00:01, 135MB/s]100%|██████████| 330M/330M [00:02<00:00, 134MB/s]
+
+[1A 44%|████▍     | 145M/330M [00:01<00:01, 134MB/s]
+[1A 86%|████████▌ | 284M/330M [00:02<00:00, 140MB/s]
+[1A 76%|███████▌  | 251M/330M [00:01<00:00, 168MB/s]
+[1A  5%|▍         | 15.0M/330M [00:00<00:04, 77.9MB/s]
+[1A 51%|█████     | 168M/330M [00:01<00:01, 137MB/s]
+[1A 37%|███▋      | 121M/330M [00:00<00:01, 139MB/s]
+[1A 48%|████▊     | 158M/330M [00:01<00:01, 133MB/s]
+[1A 81%|████████  | 267M/330M [00:01<00:00, 162MB/s]
+[1A  8%|▊         | 27.2M/330M [00:00<00:03, 100MB/s] 
+[1A 90%|████████▉ | 297M/330M [00:02<00:00, 140MB/s]
+[1A 55%|█████▌    | 182M/330M [00:01<00:01, 141MB/s]
+[1A 41%|████      | 134M/330M [00:01<00:01, 138MB/s]
+[1A 52%|█████▏    | 171M/330M [00:01<00:01, 132MB/s]
+[1A 85%|████████▌ | 282M/330M [00:01<00:00, 156MB/s]
+[1A 59%|█████▉    | 196M/330M [00:01<00:01, 141MB/s]
+[1A 45%|████▍     | 148M/330M [00:01<00:01, 140MB/s]
+[1A 12%|█▏        | 40.8M/330M [00:00<00:02, 116MB/s]
+[1A 94%|█████████▍| 311M/330M [00:02<00:00, 141MB/s]
+[1A 56%|█████▌    | 183M/330M [00:01<00:01, 132MB/s]
+[1A 63%|██████▎   | 210M/330M [00:01<00:00, 143MB/s]
+[1A 90%|█████████ | 298M/330M [00:01<00:00, 159MB/s]
+[1A 49%|████▉     | 162M/330M [00:01<00:01, 143MB/s]
+[1A 16%|█▋        | 54.0M/330M [00:00<00:02, 124MB/s]
+[1A 98%|█████████▊| 325M/330M [00:02<00:00, 143MB/s]
+[1A100%|██████████| 330M/330M [00:02<00:00, 140MB/s]
+
+[1A 59%|█████▉    | 196M/330M [00:01<00:01, 133MB/s]
+[1A 95%|█████████▍| 314M/330M [00:02<00:00, 159MB/s]
+[1A 68%|██████▊   | 223M/330M [00:01<00:00, 143MB/s]
+[1A 53%|█████▎    | 176M/330M [00:01<00:01, 144MB/s]
+[1A 20%|██        | 67.6M/330M [00:00<00:02, 130MB/s]
+[1A 64%|██████▍   | 211M/330M [00:01<00:00, 137MB/s]
+[1A 25%|██▍       | 81.0M/330M [00:00<00:01, 133MB/s]
+[1A 72%|███████▏  | 238M/330M [00:01<00:00, 148MB/s]
+[1A 58%|█████▊    | 190M/330M [00:01<00:01, 146MB/s]
+[1A100%|█████████▉| 330M/330M [00:02<00:00, 161MB/s]
+[1A 68%|██████▊   | 224M/330M [00:01<00:00, 139MB/s]
+[1A 28%|██▊       | 93.8M/330M [00:00<00:01, 133MB/s]
+[1A 77%|███████▋  | 253M/330M [00:01<00:00, 149MB/s]
+[1A 62%|██████▏   | 204M/330M [00:01<00:00, 146MB/s]100%|██████████| 330M/330M [00:02<00:00, 159MB/s]
+
+[1A 72%|███████▏  | 238M/330M [00:01<00:00, 138MB/s]
+[1A 81%|████████  | 267M/330M [00:02<00:00, 146MB/s]
+[1A 66%|██████▋   | 219M/330M [00:01<00:00, 148MB/s]
+[1A 32%|███▏      | 107M/330M [00:00<00:01, 135MB/s] 
+[1A 76%|███████▌  | 251M/330M [00:02<00:00, 139MB/s]
+[1A 36%|███▋      | 120M/330M [00:01<00:01, 137MB/s]
+[1A 85%|████████▌ | 281M/330M [00:02<00:00, 146MB/s]
+[1A 71%|███████   | 234M/330M [00:01<00:00, 149MB/s]
+[1A 80%|████████  | 264M/330M [00:02<00:00, 137MB/s]
+[1A 40%|████      | 134M/330M [00:01<00:01, 136MB/s]
+[1A 89%|████████▉ | 295M/330M [00:02<00:00, 143MB/s]
+[1A 75%|███████▌  | 248M/330M [00:01<00:00, 145MB/s]
+[1A 84%|████████▍ | 278M/330M [00:02<00:00, 138MB/s]
+[1A 44%|████▍     | 147M/330M [00:01<00:01, 136MB/s]
+[1A 94%|█████████▎| 309M/330M [00:02<00:00, 142MB/s]
+[1A 79%|███████▉  | 262M/330M [00:01<00:00, 146MB/s]
+[1A 88%|████████▊ | 291M/330M [00:02<00:00, 138MB/s]
+[1A 48%|████▊     | 160M/330M [00:01<00:01, 137MB/s]
+[1A 84%|████████▎ | 276M/330M [00:02<00:00, 147MB/s]
+[1A 98%|█████████▊| 323M/330M [00:02<00:00, 145MB/s]
+[1A 92%|█████████▏| 304M/330M [00:02<00:00, 138MB/s]100%|██████████| 330M/330M [00:02<00:00, 139MB/s]
+
+[1A 53%|█████▎    | 174M/330M [00:01<00:01, 139MB/s]
+[1A 88%|████████▊ | 290M/330M [00:02<00:00, 147MB/s]
+[1A 96%|█████████▌| 318M/330M [00:02<00:00, 138MB/s]
+[1A 92%|█████████▏| 306M/330M [00:02<00:00, 150MB/s]
+[1A 57%|█████▋    | 188M/330M [00:01<00:01, 141MB/s]100%|██████████| 330M/330M [00:02<00:00, 131MB/s]
+
+[1A 61%|██████    | 201M/330M [00:01<00:00, 139MB/s]
+[1A 97%|█████████▋| 320M/330M [00:02<00:00, 152MB/s]100%|██████████| 330M/330M [00:02<00:00, 144MB/s]
+
+[1A 65%|██████▍   | 214M/330M [00:01<00:00, 138MB/s]
+[1A 69%|██████▉   | 228M/330M [00:01<00:00, 138MB/s]
+[1A 73%|███████▎  | 242M/330M [00:01<00:00, 140MB/s]
+[1A 77%|███████▋  | 255M/330M [00:02<00:00, 140MB/s]
+[1A 81%|████████▏ | 269M/330M [00:02<00:00, 139MB/s]
+[1A 86%|████████▌ | 283M/330M [00:02<00:00, 142MB/s]
+[1A 90%|█████████ | 298M/330M [00:02<00:00, 146MB/s]
+[1A 94%|█████████▍| 312M/330M [00:02<00:00, 146MB/s]
+[1A 99%|█████████▊| 326M/330M [00:02<00:00, 146MB/s]100%|██████████| 330M/330M [00:02<00:00, 135MB/s]
+10442
+✓ App completed. View run at 
+https://modal.com/apps/ts5789/main/ap-euBPL6ULFAzc3GLz7WbrR5

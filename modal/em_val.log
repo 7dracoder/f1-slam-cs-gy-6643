@@ -1,0 +1,465 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/ts5789/main/ap-YQX0Z1VcNRrRGatfXAqjAG
+Building image im-XihKVxs284mPn3FjM36Uff
+
+=> Step 0: FROM base
+
+=> Step 1: RUN python -m pip install numpy pillow timm torch torchvision
+Looking in indexes: http://pypi-mirror.modal.local:5555/simple
+Collecting numpy
+  Downloading http://pypi-mirror.modal.local:5555/simple/numpy/numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting pillow
+  Downloading http://pypi-mirror.modal.local:5555/simple/pillow/pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting timm
+  Downloading http://pypi-mirror.modal.local:5555/simple/timm/timm-1.0.31-py3-none-any.whl.metadata (42 kB)
+Collecting torch
+  Downloading http://pypi-mirror.modal.local:5555/simple/torch/torch-2.15.0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (36 kB)
+Collecting torchvision
+  Downloading http://pypi-mirror.modal.local:5555/simple/torchvision/torchvision-0.29.2-py3-none-manylinux_2_28_x86_64.whl.metadata (5.7 kB)
+Collecting pyyaml (from timm)
+  Downloading http://pypi-mirror.modal.local:5555/simple/pyyaml/pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+Collecting huggingface_hub (from timm)
+  Downloading http://pypi-mirror.modal.local:5555/simple/huggingface-hub/huggingface_hub-2.6.0-py3-none-any.whl.metadata (16 kB)
+Collecting safetensors (from timm)
+  Downloading http://pypi-mirror.modal.local:5555/simple/safetensors/safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+Collecting filelock (from torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/filelock/filelock-4.3.3-py3-none-any.whl.metadata (2.3 kB)
+Collecting typing-extensions>=4.13.0 (from torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/typing-extensions/typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting setuptools>=77.0.3 (from torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/setuptools/setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+Collecting sympy>=1.13.3 (from torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/sympy/sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Collecting networkx>=2.5.1 (from torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/networkx/networkx-3.6.1-py3-none-any.whl.metadata (6.8 kB)
+Collecting jinja2 (from torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/jinja2/jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting fsspec>=0.8.5 (from torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/fsspec/fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Collecting cuda-toolkit==13.2.2 (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/cuda-toolkit/cuda_toolkit-13.2.2-py2.py3-none-any.whl.metadata (20 kB)
+Collecting cuda-bindings<14,>=13.0.3 (from torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/cuda-bindings/cuda_bindings-13.5.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (2.5 kB)
+Collecting nvidia-cudnn-cu13==9.26.0.51 (from torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cudnn-cu13/nvidia_cudnn_cu13-9.26.0.51-py3-none-manylinux_2_27_x86_64.whl.metadata (1.9 kB)
+Collecting nvidia-cusparselt-cu13==0.8.1 (from torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cusparselt-cu13/nvidia_cusparselt_cu13-0.8.1-py3-none-manylinux2014_x86_64.whl.metadata (12 kB)
+Collecting nvidia-nccl-cu13==2.30.7 (from torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-nccl-cu13/nvidia_nccl_cu13-2.30.7-py3-none-manylinux_2_18_x86_64.whl.metadata (2.1 kB)
+Collecting nvidia-nvshmem-cu13==3.7.2 (from torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-nvshmem-cu13/nvidia_nvshmem_cu13-3.7.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.2 kB)
+Collecting triton~=3.9.0 (from torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/triton/triton-3.9.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (978 bytes)
+Collecting nvidia-cublas==13.4.1.3.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cublas/nvidia_cublas-13.4.1.3-py3-none-manylinux_2_27_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-cuda-nvrtc==13.2.86.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cuda-nvrtc/nvidia_cuda_nvrtc-13.2.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-cuda-runtime==13.2.86.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cuda-runtime/nvidia_cuda_runtime-13.2.86-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-cufft==12.2.0.57.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cufft/nvidia_cufft-12.2.0.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-nvjitlink<14,>=13.2.86 (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-nvjitlink/nvidia_nvjitlink-13.5.37-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-cufile==1.17.1.22.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cufile/nvidia_cufile-1.17.1.22-py3-none-manylinux_2_27_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-cuda-cupti==13.2.86.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cuda-cupti/nvidia_cuda_cupti-13.2.86-py3-none-manylinux_2_25_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-cusolver==12.2.0.11.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cusolver/nvidia_cusolver-12.2.0.11-py3-none-manylinux_2_27_x86_64.whl.metadata (1.9 kB)
+Collecting nvidia-cusparse==12.7.10.12.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cusparse/nvidia_cusparse-12.7.10.12-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-nvtx==13.2.86.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-nvtx/nvidia_nvtx-13.2.86-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl.metadata (1.9 kB)
+Collecting nvidia-cuda-cccl (from nvidia-nvshmem-cu13==3.7.2->torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cuda-cccl/nvidia_cuda_cccl-13.3.5.0.6-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.7 kB)
+Collecting cuda-pathfinder>=1.4.2 (from cuda-bindings<14,>=13.0.3->torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/cuda-pathfinder/cuda_pathfinder-1.9.1-py3-none-any.whl.metadata (1.9 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/mpmath/mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting click<9.0.0,>=8.4.2 (from huggingface_hub->timm)
+  Downloading http://pypi-mirror.modal.local:5555/simple/click/click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting hf-xet<2.0.0,>=1.8.0 (from huggingface_hub->timm)
+  Downloading http://pypi-mirror.modal.local:5555/simple/hf-xet/hf_xet-1.8.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+Collecting httpx2<3,>=2.0.0 (from huggingface_hub->timm)
+  Downloading http://pypi-mirror.modal.local:5555/simple/httpx2/httpx2-2.18.0-py3-none-any.whl.metadata (10 kB)
+Collecting packaging>=20.9 (from huggingface_hub->timm)
+  Downloading http://pypi-mirror.modal.local:5555/simple/packaging/packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting tqdm>=4.42.1 (from huggingface_hub->timm)
+  Downloading http://pypi-mirror.modal.local:5555/simple/tqdm/tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+Collecting anyio>=4.10 (from httpx2<3,>=2.0.0->huggingface_hub->timm)
+  Downloading http://pypi-mirror.modal.local:5555/simple/anyio/anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+Collecting httpcore2==2.18.0 (from httpx2<3,>=2.0.0->huggingface_hub->timm)
+  Downloading http://pypi-mirror.modal.local:5555/simple/httpcore2/httpcore2-2.18.0-py3-none-any.whl.metadata (30 kB)
+Collecting idna>=3.18 (from httpx2<3,>=2.0.0->huggingface_hub->timm)
+  Downloading http://pypi-mirror.modal.local:5555/simple/idna/idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+Collecting truststore>=0.10 (from httpx2<3,>=2.0.0->huggingface_hub->timm)
+  Downloading http://pypi-mirror.modal.local:5555/simple/truststore/truststore-0.10.5-py3-none-any.whl.metadata (4.5 kB)
+Collecting h11>=0.16 (from httpcore2==2.18.0->httpx2<3,>=2.0.0->huggingface_hub->timm)
+  Downloading http://pypi-mirror.modal.local:5555/simple/h11/h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting MarkupSafe>=2.0 (from jinja2->torch)
+  Downloading http://pypi-mirror.modal.local:5555/simple/markupsafe/markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/numpy/numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 815.6 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/pillow/pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 759.4 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/timm/timm-1.0.31-py3-none-any.whl (2.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.8/2.8 MB 699.0 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/torch/torch-2.15.0-cp311-cp311-manylinux_2_28_x86_64.whl (539.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 539.1/539.1 MB 816.2 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/cuda-toolkit/cuda_toolkit-13.2.2-py2.py3-none-any.whl (2.6 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cudnn-cu13/nvidia_cudnn_cu13-9.26.0.51-py3-none-manylinux_2_27_x86_64.whl (519.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 519.2/519.2 MB 934.3 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cusparselt-cu13/nvidia_cusparselt_cu13-0.8.1-py3-none-manylinux2014_x86_64.whl (170.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 170.1/170.1 MB 1.0 GB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-nccl-cu13/nvidia_nccl_cu13-2.30.7-py3-none-manylinux_2_18_x86_64.whl (216.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 216.0/216.0 MB 1.0 GB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-nvshmem-cu13/nvidia_nvshmem_cu13-3.7.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (135.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 135.4/135.4 MB 1.0 GB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/cuda-bindings/cuda_bindings-13.5.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (8.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.4/8.4 MB 1.1 GB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cublas/nvidia_cublas-13.4.1.3-py3-none-manylinux_2_27_x86_64.whl (404.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 404.9/404.9 MB 1.0 GB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cuda-cupti/nvidia_cuda_cupti-13.2.86-py3-none-manylinux_2_25_x86_64.whl (12.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 1.1 GB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cuda-nvrtc/nvidia_cuda_nvrtc-13.2.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (47.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 47.0/47.0 MB 1.0 GB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cuda-runtime/nvidia_cuda_runtime-13.2.86-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 1.1 GB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cufft/nvidia_cufft-12.2.0.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (218.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 218.3/218.3 MB 1.0 GB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cufile/nvidia_cufile-1.17.1.22-py3-none-manylinux_2_27_x86_64.whl (1.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 1.1 GB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cusolver/nvidia_cusolver-12.2.0.11-py3-none-manylinux_2_27_x86_64.whl (227.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 227.9/227.9 MB 1.0 GB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cusparse/nvidia_cusparse-12.7.10.12-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (151.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 151.0/151.0 MB 1.0 GB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-nvjitlink/nvidia_nvjitlink-13.5.37-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (46.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 46.6/46.6 MB 1.0 GB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-nvtx/nvidia_nvtx-13.2.86-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl (153 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/triton/triton-3.9.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (285.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 285.8/285.8 MB 1.0 GB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/torchvision/torchvision-0.29.2-py3-none-manylinux_2_28_x86_64.whl (7.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.6/7.6 MB 1.1 GB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/cuda-pathfinder/cuda_pathfinder-1.9.1-py3-none-any.whl (63 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/fsspec/fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/networkx/networkx-3.6.1-py3-none-any.whl (2.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 750.9 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/setuptools/setuptools-84.2.1-py3-none-any.whl (876 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 876.3/876.3 kB 1.2 GB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/sympy/sympy-1.14.0-py3-none-any.whl (6.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 831.4 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/mpmath/mpmath-1.3.0-py3-none-any.whl (536 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 1.1 GB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/typing-extensions/typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/filelock/filelock-4.3.3-py3-none-any.whl (245 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/huggingface-hub/huggingface_hub-2.6.0-py3-none-any.whl (867 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 867.1/867.1 kB 1.3 GB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/click/click-8.5.1-py3-none-any.whl (126 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/hf-xet/hf_xet-1.8.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.3/4.3 MB 1.1 GB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/httpx2/httpx2-2.18.0-py3-none-any.whl (99 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/httpcore2/httpcore2-2.18.0-py3-none-any.whl (87 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/anyio/anyio-4.16.0-py3-none-any.whl (134 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/h11/h11-0.16.0-py3-none-any.whl (37 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/idna/idna-3.21-py3-none-any.whl (69 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/packaging/packaging-26.4-py3-none-any.whl (140 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/pyyaml/pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (828 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 828.0/828.0 kB 1.2 GB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/tqdm/tqdm-4.70.1-py3-none-any.whl (80 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/truststore/truststore-0.10.5-py3-none-any.whl (19 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/jinja2/jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/markupsafe/markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cuda-cccl/nvidia_cuda_cccl-13.3.5.0.6-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.1/4.1 MB 968.1 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/safetensors/safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (516 kB)
+Installing collected packages: nvidia-cusparselt-cu13, mpmath, cuda-toolkit, typing-extensions, truststore, triton, tqdm, sympy, setuptools, safetensors, pyyaml, pillow, packaging, nvidia-nvtx, nvidia-nvjitlink, nvidia-nccl-cu13, nvidia-cufile, nvidia-cuda-runtime, nvidia-cuda-nvrtc, nvidia-cuda-cupti, nvidia-cuda-cccl, numpy, networkx, MarkupSafe, idna, hf-xet, h11, fsspec, filelock, cuda-pathfinder, click, nvidia-nvshmem-cu13, nvidia-cusparse, nvidia-cufft, nvidia-cublas, jinja2, httpcore2, cuda-bindings, anyio, nvidia-cusolver, nvidia-cudnn-cu13, httpx2, huggingface_hub, torch, torchvision, timm
+  Attempting uninstall: setuptools
+    Found existing installation: setuptools 65.5.1
+    Uninstalling setuptools-65.5.1:
+      Successfully uninstalled setuptools-65.5.1
+
+Successfully installed MarkupSafe-3.0.4 anyio-4.16.0 click-8.5.1 cuda-bindings-13.5.0 cuda-pathfinder-1.9.1 cuda-toolkit-13.2.2 filelock-4.3.3 fsspec-2026.9.0 h11-0.16.0 hf-xet-1.8.0 httpcore2-2.18.0 httpx2-2.18.0 huggingface_hub-2.6.0 idna-3.21 jinja2-3.1.6 mpmath-1.3.0 networkx-3.6.1 numpy-2.4.6 nvidia-cublas-13.4.1.3 nvidia-cuda-cccl-13.3.5.0.6 nvidia-cuda-cupti-13.2.86 nvidia-cuda-nvrtc-13.2.86 nvidia-cuda-runtime-13.2.86 nvidia-cudnn-cu13-9.26.0.51 nvidia-cufft-12.2.0.57 nvidia-cufile-1.17.1.22 nvidia-cusolver-12.2.0.11 nvidia-cusparse-12.7.10.12 nvidia-cusparselt-cu13-0.8.1 nvidia-nccl-cu13-2.30.7 nvidia-nvjitlink-13.5.37 nvidia-nvshmem-cu13-3.7.2 nvidia-nvtx-13.2.86 packaging-26.4 pillow-13.0.0 pyyaml-6.0.4 safetensors-0.8.0 setuptools-84.2.1 sympy-1.14.0 timm-1.0.31 torch-2.15.0 torchvision-0.29.2 tqdm-4.70.1 triton-3.9.0 truststore-0.10.5 typing-extensions-4.16.0
+
+[notice] A new release of pip is available: 25.2 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+Saving image...
+Image saved, took 5.26s
+
+Built image im-XihKVxs284mPn3FjM36Uff in 45.42s
+
+
+✓ Created objects.
+├── ✓ Uploaded 
+│   /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/f1/modal/embed.py
+└── ✓ Created Function Emb.*.
+106
+Downloading: "https://github.com/facebookresearch/dinov2/zipball/main" to /root/.cache/torch/hub/main.zip
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+Downloading: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth" to /root/.cache/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth
+
+[1A  0%|          | 0.00/330M [00:00<?, ?B/s]
+[1A  3%|▎         | 11.4M/330M [00:00<00:02, 119MB/s]
+Downloading: "https://github.com/facebookresearch/dinov2/zipball/main" to /root/.cache/torch/hub/main.zip
+[1A  7%|▋         | 24.0M/330M [00:00<00:02, 127MB/s]
+[1A 11%|█         | 36.1M/330M [00:00<00:02, 123MB/s]
+[1A 15%|█▍        | 48.5M/330M [00:00<00:02, 125MB/s]
+[1A 18%|█▊        | 61.0M/330M [00:00<00:02, 127MB/s]
+[1A 22%|██▏       | 73.6M/330M [00:00<00:02, 128MB/s]
+[1A 26%|██▌       | 86.1M/330M [00:00<00:01, 129MB/s]
+[1A 30%|███       | 101M/330M [00:00<00:01, 136MB/s] 
+[1A 35%|███▌      | 117M/330M [00:00<00:01, 147MB/s]/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+
+[1A 40%|████      | 134M/330M [00:01<00:01, 155MB/s]/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+
+[1A 45%|████▍     | 148M/330M [00:01<00:01, 143MB/s]
+[1A 49%|████▉     | 162M/330M [00:01<00:01, 138MB/s]
+[1A 53%|█████▎    | 176M/330M [00:01<00:01, 136MB/s]
+[1A 57%|█████▋    | 189M/330M [00:01<00:01, 134MB/s]
+[1A 61%|██████    | 202M/330M [00:01<00:01, 133MB/s]
+[1A 65%|██████▍   | 214M/330M [00:01<00:00, 131MB/s]
+[1A 69%|██████▉   | 227M/330M [00:01<00:00, 131MB/s]
+[1A 73%|███████▎  | 240M/330M [00:01<00:00, 131MB/s]
+[1A 76%|███████▋  | 252M/330M [00:01<00:00, 130MB/s]
+[1A 80%|████████  | 265M/330M [00:02<00:00, 129MB/s]
+[1A 84%|████████▍ | 277M/330M [00:02<00:00, 129MB/s]
+Downloading: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth" to /root/.cache/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth
+[1A 88%|████████▊ | 290M/330M [00:02<00:00, 130MB/s]
+[1A 92%|█████████▏| 303M/330M [00:02<00:00, 131MB/s]
+[1A  0%|          | 0.00/330M [00:00<?, ?B/s]
+[1A 96%|█████████▌| 316M/330M [00:02<00:00, 129MB/s]
+[1A  3%|▎         | 11.4M/330M [00:00<00:02, 118MB/s]
+[1A 99%|█████████▉| 328M/330M [00:02<00:00, 130MB/s]100%|██████████| 330M/330M [00:02<00:00, 133MB/s]
+
+[1A  7%|▋         | 24.4M/330M [00:00<00:02, 129MB/s]
+[1A 11%|█▏        | 37.6M/330M [00:00<00:02, 133MB/s]
+Downloading: "https://github.com/facebookresearch/dinov2/zipball/main" to /root/.cache/torch/hub/main.zip
+Downloading: "https://github.com/facebookresearch/dinov2/zipball/main" to /root/.cache/torch/hub/main.zip
+[1A 15%|█▌        | 50.8M/330M [00:00<00:02, 135MB/s]
+[1A 19%|█▉        | 63.6M/330M [00:00<00:02, 134MB/s]
+Downloading: "https://github.com/facebookresearch/dinov2/zipball/main" to /root/.cache/torch/hub/main.zip
+[1A 23%|██▎       | 76.5M/330M [00:00<00:02, 133MB/s]
+[1A 27%|██▋       | 89.2M/330M [00:00<00:01, 133MB/s]
+[1A 31%|███       | 102M/330M [00:00<00:01, 134MB/s] /root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+
+[1A 35%|███▍      | 115M/330M [00:00<00:01, 133MB/s]/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+
+[1A 39%|███▊      | 128M/330M [00:01<00:01, 131MB/s]/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+
+[1A 43%|████▎     | 140M/330M [00:01<00:01, 131MB/s]
+[1A 47%|████▋     | 154M/330M [00:01<00:01, 134MB/s]
+[1A 50%|█████     | 167M/330M [00:01<00:01, 133MB/s]
+[1A 54%|█████▍    | 180M/330M [00:01<00:01, 135MB/s]/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+Downloading: "https://github.com/facebookresearch/dinov2/zipball/main" to /root/.cache/torch/hub/main.zip
+
+[1A 58%|█████▊    | 193M/330M [00:01<00:01, 135MB/s]
+[1A 63%|██████▎   | 207M/330M [00:01<00:00, 138MB/s]
+Downloading: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth" to /root/.cache/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth
+[1A 67%|██████▋   | 220M/330M [00:01<00:00, 139MB/s]
+[1A 71%|███████   | 235M/330M [00:01<00:00, 142MB/s]
+[1A 75%|███████▌  | 248M/330M [00:01<00:00, 141MB/s]/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+
+[1A  0%|          | 0.00/330M [00:00<?, ?B/s]/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+
+[1A 79%|███████▉  | 262M/330M [00:02<00:00, 139MB/s]
+[1A  3%|▎         | 10.6M/330M [00:00<00:03, 110MB/s]
+[1A 83%|████████▎ | 275M/330M [00:02<00:00, 139MB/s]
+[1A  7%|▋         | 23.6M/330M [00:00<00:02, 125MB/s]
+[1A 11%|█         | 35.9M/330M [00:00<00:02, 126MB/s]
+[1A 87%|████████▋ | 289M/330M [00:02<00:00, 138MB/s]
+Downloading: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth" to /root/.cache/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth
+[1A 15%|█▍        | 49.0M/330M [00:00<00:02, 131MB/s]
+[1A 91%|█████████▏| 302M/330M [00:02<00:00, 138MB/s]
+[1A 19%|█▊        | 61.6M/330M [00:00<00:02, 131MB/s]
+[1A 95%|█████████▌| 315M/330M [00:02<00:00, 135MB/s]
+[1A 99%|█████████▉| 328M/330M [00:02<00:00, 134MB/s]100%|██████████| 330M/330M [00:02<00:00, 135MB/s]
+
+[1A  0%|          | 0.00/330M [00:00<?, ?B/s]
+Downloading: "https://github.com/facebookresearch/dinov2/zipball/main" to /root/.cache/torch/hub/main.zip
+[1A 23%|██▎       | 74.4M/330M [00:00<00:02, 132MB/s]
+[1A  4%|▎         | 12.0M/330M [00:00<00:02, 125MB/s]
+[1A 26%|██▋       | 87.0M/330M [00:00<00:01, 129MB/s]
+[1A  8%|▊         | 26.8M/330M [00:00<00:02, 142MB/s]
+[1A 30%|███       | 101M/330M [00:00<00:01, 134MB/s] 
+Downloading: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth" to /root/.cache/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth
+[1A 35%|███▍      | 115M/330M [00:00<00:01, 138MB/s]
+[1A 12%|█▏        | 40.6M/330M [00:00<00:02, 143MB/s]
+[1A 39%|███▉      | 129M/330M [00:01<00:01, 140MB/s]
+[1A 17%|█▋        | 55.0M/330M [00:00<00:01, 146MB/s]
+[1A  0%|          | 0.00/330M [00:00<?, ?B/s]
+[1A 43%|████▎     | 142M/330M [00:01<00:01, 136MB/s]
+[1A 21%|██        | 70.1M/330M [00:00<00:01, 150MB/s]
+[1A  2%|▏         | 5.00M/330M [00:00<00:06, 52.2MB/s]
+[1A 47%|████▋     | 155M/330M [00:01<00:01, 130MB/s]
+[1A  4%|▎         | 11.9M/330M [00:00<00:05, 63.5MB/s]
+Downloading: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth" to /root/.cache/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth
+[1A 26%|██▌       | 85.8M/330M [00:00<00:01, 155MB/s]
+[1A 51%|█████     | 168M/330M [00:01<00:01, 126MB/s]
+[1A  8%|▊         | 27.0M/330M [00:00<00:02, 106MB/s] 
+[1A 30%|███       | 101M/330M [00:00<00:01, 154MB/s] /root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+
+[1A 55%|█████▍    | 180M/330M [00:01<00:01, 128MB/s]
+[1A 13%|█▎        | 42.0M/330M [00:00<00:02, 126MB/s]
+[1A  0%|          | 0.00/330M [00:00<?, ?B/s]
+[1A 35%|███▍      | 115M/330M [00:00<00:01, 154MB/s]
+[1A 40%|███▉      | 131M/330M [00:00<00:01, 156MB/s]/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+
+[1A 17%|█▋        | 56.9M/330M [00:00<00:02, 137MB/s]
+[1A 58%|█████▊    | 193M/330M [00:01<00:01, 126MB/s]
+[1A 62%|██████▏   | 205M/330M [00:01<00:01, 128MB/s]
+[1A 45%|████▍     | 147M/330M [00:01<00:01, 161MB/s]
+[1A 22%|██▏       | 71.5M/330M [00:00<00:01, 142MB/s]
+[1A  2%|▏         | 5.00M/330M [00:00<00:06, 52.4MB/s]
+[1A 66%|██████▌   | 218M/330M [00:01<00:00, 131MB/s]
+[1A 49%|████▉     | 163M/330M [00:01<00:01, 161MB/s]
+[1A  4%|▍         | 13.5M/330M [00:00<00:04, 73.3MB/s]
+[1A 26%|██▌       | 86.0M/330M [00:00<00:01, 145MB/s]
+[1A  8%|▊         | 26.2M/330M [00:00<00:03, 101MB/s] 
+[1A 70%|███████   | 232M/330M [00:01<00:00, 132MB/s]
+[1A 54%|█████▍    | 179M/330M [00:01<00:00, 164MB/s]
+[1A 30%|███       | 99.9M/330M [00:00<00:01, 144MB/s]
+[1A 12%|█▏        | 39.8M/330M [00:00<00:02, 117MB/s]
+[1A 59%|█████▉    | 195M/330M [00:01<00:00, 166MB/s]
+[1A 74%|███████▍  | 245M/330M [00:01<00:00, 134MB/s]
+[1A 34%|███▍      | 114M/330M [00:00<00:01, 145MB/s] 
+[1A 16%|█▌        | 53.5M/330M [00:00<00:02, 126MB/s]
+[1A 64%|██████▍   | 211M/330M [00:01<00:00, 166MB/s]
+[1A 39%|███▉      | 129M/330M [00:01<00:01, 148MB/s]
+[1A 78%|███████▊  | 258M/330M [00:02<00:00, 134MB/s]
+[1A 20%|██        | 66.5M/330M [00:00<00:02, 129MB/s]
+[1A 43%|████▎     | 144M/330M [00:01<00:01, 150MB/s]
+[1A 69%|██████▉   | 227M/330M [00:01<00:00, 165MB/s]
+[1A 24%|██▍       | 80.1M/330M [00:00<00:01, 134MB/s]
+[1A 82%|████████▏ | 271M/330M [00:02<00:00, 135MB/s]
+[1A 86%|████████▌ | 284M/330M [00:02<00:00, 131MB/s]
+[1A 48%|████▊     | 159M/330M [00:01<00:01, 153MB/s]
+[1A 75%|███████▍  | 246M/330M [00:01<00:00, 175MB/s]
+[1A 29%|██▊       | 94.5M/330M [00:00<00:01, 139MB/s]
+[1A 90%|████████▉ | 296M/330M [00:02<00:00, 127MB/s]
+Downloading: "https://github.com/facebookresearch/dinov2/zipball/main" to /root/.cache/torch/hub/main.zip
+[1A 53%|█████▎    | 174M/330M [00:01<00:01, 155MB/s]
+[1A 33%|███▎      | 108M/330M [00:00<00:01, 139MB/s] 
+[1A 81%|████████  | 266M/330M [00:01<00:00, 184MB/s]
+[1A 93%|█████████▎| 308M/330M [00:02<00:00, 126MB/s]
+[1A 57%|█████▋    | 189M/330M [00:01<00:00, 155MB/s]
+[1A 37%|███▋      | 122M/330M [00:01<00:01, 141MB/s]
+[1A 87%|████████▋ | 286M/330M [00:01<00:00, 192MB/s]
+[1A 93%|█████████▎| 306M/330M [00:01<00:00, 196MB/s]
+[1A 62%|██████▏   | 204M/330M [00:01<00:00, 156MB/s]
+[1A 97%|█████████▋| 321M/330M [00:02<00:00, 127MB/s]100%|██████████| 330M/330M [00:02<00:00, 130MB/s]
+
+[1A 41%|████      | 136M/330M [00:01<00:01, 142MB/s]
+[1A 98%|█████████▊| 324M/330M [00:02<00:00, 187MB/s]
+[1A 45%|████▌     | 150M/330M [00:01<00:01, 145MB/s]
+[1A 66%|██████▋   | 219M/330M [00:01<00:00, 153MB/s]100%|██████████| 330M/330M [00:02<00:00, 168MB/s]
+
+[1A 50%|████▉     | 164M/330M [00:01<00:01, 140MB/s]
+[1A 71%|███████   | 234M/330M [00:01<00:00, 153MB/s]
+[1A 75%|███████▌  | 248M/330M [00:01<00:00, 152MB/s]
+Downloading: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth" to /root/.cache/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth
+[1A 54%|█████▎    | 177M/330M [00:01<00:01, 134MB/s]
+[1A 80%|███████▉  | 263M/330M [00:01<00:00, 151MB/s]
+[1A 58%|█████▊    | 192M/330M [00:01<00:01, 137MB/s]/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+
+[1A  0%|          | 0.00/330M [00:00<?, ?B/s]
+[1A 84%|████████▍ | 278M/330M [00:02<00:00, 150MB/s]
+[1A 63%|██████▎   | 208M/330M [00:01<00:00, 145MB/s]
+[1A 88%|████████▊ | 292M/330M [00:02<00:00, 150MB/s]
+[1A  3%|▎         | 9.50M/330M [00:00<00:03, 99.5MB/s]
+[1A 67%|██████▋   | 222M/330M [00:01<00:00, 147MB/s]/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+
+[1A 93%|█████████▎| 307M/330M [00:02<00:00, 151MB/s]
+[1A  6%|▋         | 21.4M/330M [00:00<00:02, 114MB/s] 
+[1A 71%|███████▏  | 236M/330M [00:01<00:00, 145MB/s]
+[1A 97%|█████████▋| 321M/330M [00:02<00:00, 148MB/s]
+[1A 76%|███████▌  | 250M/330M [00:01<00:00, 144MB/s]
+[1A 10%|█         | 34.0M/330M [00:00<00:02, 122MB/s]100%|██████████| 330M/330M [00:02<00:00, 144MB/s]
+
+[1A 80%|███████▉  | 264M/330M [00:02<00:00, 142MB/s]
+[1A 14%|█▍        | 47.5M/330M [00:00<00:02, 130MB/s]
+[1A 84%|████████▍ | 278M/330M [00:02<00:00, 143MB/s]
+[1A 18%|█▊        | 60.6M/330M [00:00<00:02, 132MB/s]
+[1A 22%|██▏       | 73.5M/330M [00:00<00:02, 133MB/s]
+[1A 88%|████████▊ | 292M/330M [00:02<00:00, 145MB/s]
+[1A 26%|██▋       | 86.8M/330M [00:00<00:01, 135MB/s]
+[1A 93%|█████████▎| 306M/330M [00:02<00:00, 146MB/s]
+[1A 30%|███       | 99.9M/330M [00:00<00:01, 135MB/s]
+[1A 97%|█████████▋| 320M/330M [00:02<00:00, 146MB/s]100%|██████████| 330M/330M [00:02<00:00, 137MB/s]
+Downloading: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth" to /root/.cache/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth
+
+[1A 34%|███▍      | 113M/330M [00:00<00:01, 133MB/s] 
+[1A 38%|███▊      | 126M/330M [00:01<00:01, 133MB/s]
+[1A 42%|████▏     | 138M/330M [00:01<00:01, 132MB/s]
+[1A  0%|          | 0.00/330M [00:00<?, ?B/s]
+[1A  5%|▌         | 16.8M/330M [00:00<00:01, 175MB/s]
+[1A 46%|████▌     | 151M/330M [00:01<00:01, 132MB/s]
+[1A 50%|████▉     | 164M/330M [00:01<00:01, 132MB/s]
+[1A 10%|█         | 33.5M/330M [00:00<00:01, 175MB/s]
+[1A 16%|█▌        | 51.5M/330M [00:00<00:01, 181MB/s]
+[1A 53%|█████▎    | 177M/330M [00:01<00:01, 133MB/s]
+[1A 57%|█████▋    | 189M/330M [00:01<00:01, 130MB/s]
+[1A 21%|██        | 69.4M/330M [00:00<00:01, 183MB/s]
+[1A 26%|██▋       | 86.9M/330M [00:00<00:01, 181MB/s]
+[1A 61%|██████    | 202M/330M [00:01<00:01, 129MB/s]
+[1A 32%|███▏      | 104M/330M [00:00<00:01, 182MB/s] 
+[1A 37%|███▋      | 122M/330M [00:00<00:01, 184MB/s]
+[1A 65%|██████▍   | 214M/330M [00:01<00:00, 130MB/s]
+[1A 69%|██████▊   | 227M/330M [00:01<00:00, 130MB/s]
+[1A 73%|███████▎  | 240M/330M [00:01<00:00, 131MB/s]
+[1A 42%|████▏     | 140M/330M [00:00<00:01, 185MB/s]
+[1A 48%|████▊     | 158M/330M [00:00<00:00, 185MB/s]
+[1A 76%|███████▋  | 252M/330M [00:02<00:00, 132MB/s]
+[1A 80%|████████  | 265M/330M [00:02<00:00, 132MB/s]
+[1A 53%|█████▎    | 176M/330M [00:01<00:00, 185MB/s]
+[1A 59%|█████▊    | 193M/330M [00:01<00:00, 184MB/s]
+[1A 84%|████████▍ | 278M/330M [00:02<00:00, 130MB/s]
+[1A 88%|████████▊ | 292M/330M [00:02<00:00, 135MB/s]
+[1A 64%|██████▍   | 212M/330M [00:01<00:00, 185MB/s]
+[1A 70%|██████▉   | 230M/330M [00:01<00:00, 188MB/s]
+[1A 92%|█████████▏| 306M/330M [00:02<00:00, 137MB/s]
+[1A 96%|█████████▋| 319M/330M [00:02<00:00, 135MB/s]
+[1A 75%|███████▌  | 248M/330M [00:01<00:00, 189MB/s]
+[1A 81%|████████  | 266M/330M [00:01<00:00, 188MB/s]100%|██████████| 330M/330M [00:02<00:00, 132MB/s]
+
+[1A 86%|████████▌ | 284M/330M [00:01<00:00, 188MB/s]
+[1A 92%|█████████▏| 303M/330M [00:01<00:00, 188MB/s]
+[1A 97%|█████████▋| 321M/330M [00:01<00:00, 188MB/s]100%|██████████| 330M/330M [00:01<00:00, 186MB/s]
+10442
+[modal-client] 2026-12-06T23:28:30-0500 Timed out waiting for final app logs.
+✓ App completed. View run at 
+https://modal.com/apps/ts5789/main/ap-YQX0Z1VcNRrRGatfXAqjAG

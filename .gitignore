@@ -1,0 +1,24 @@
+# dataset (never commit)
+train.csv
+train_telemetry.csv
+tel10*.npy
+sample_submission.csv
+tracks/
+*.mp4
+*.raw
+*.jpg
+*.zip
+*.tar.gz
+frames/
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+._*
+.DS_Store
+# secrets
+.env
+.kaggle/
+*.toml
+# big files live in Google Drive
+*.tar.part_*

@@ -1,0 +1,140 @@
+✓ Initialized. View run at 
+https://modal.com/apps/ts5789/main/ap-J1cvsmZZPjaqgeG1aYH0Bs
+Building image im-imIT0Q25TwLzuREqHGQfFV
+
+=> Step 0: FROM base
+
+=> Step 1: RUN python -m pip install numpy requests
+Looking in indexes: http://pypi-mirror.modal.local:5555/simple
+Collecting numpy
+  Downloading http://pypi-mirror.modal.local:5555/simple/numpy/numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting requests
+  Downloading http://pypi-mirror.modal.local:5555/simple/requests/requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting charset_normalizer<4,>=2 (from requests)
+  Downloading http://pypi-mirror.modal.local:5555/simple/charset-normalizer/charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+Collecting idna<4,>=2.5 (from requests)
+  Downloading http://pypi-mirror.modal.local:5555/simple/idna/idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+Collecting urllib3<3,>=1.26 (from requests)
+  Downloading http://pypi-mirror.modal.local:5555/simple/urllib3/urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+Collecting certifi>=2023.5.7 (from requests)
+  Downloading http://pypi-mirror.modal.local:5555/simple/certifi/certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/numpy/numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 712.5 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/requests/requests-2.34.2-py3-none-any.whl (73 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/charset-normalizer/charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/idna/idna-3.21-py3-none-any.whl (69 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/urllib3/urllib3-2.8.0-py3-none-any.whl (135 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/certifi/certifi-2026.11.20-py3-none-any.whl (127 kB)
+Installing collected packages: urllib3, numpy, idna, charset_normalizer, certifi, requests
+
+Successfully installed certifi-2026.11.20 charset_normalizer-3.5.3 idna-3.21 numpy-2.4.6 requests-2.34.2 urllib3-2.8.0
+
+[notice] A new release of pip is available: 25.2 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+Saving image...
+Image saved, took 1.43s
+
+Built image im-imIT0Q25TwLzuREqHGQfFV in 5.88s
+
+
+✓ Created objects.
+├── ✓ Uploaded 
+│   /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/f1/modal/extract.py
+├── ✓ Created Function index.
+└── ✓ Created Function extract.
+0
+Stopping app - user stopped from CLI.
+Runner terminated.
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/f1/modal/../../.venv/b │
+│ in/modal:6 in <module>                                                       │
+│                                                                              │
+│   5 │   sys.argv[0] = sys.argv[0].removesuffix('.exe')                       │
+│ ❱ 6 │   sys.exit(main())                                                     │
+│   7                                                                          │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/modal/__main__.py:21 in main                                    │
+│                                                                              │
+│   20 │   │   try:                                                            │
+│ ❱ 21 │   │   │   entrypoint_cli()                                            │
+│   22                                                                         │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/click/core.py:1653 in __call__                                  │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/click/core.py:1560 in main                                      │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/modal/cli/_help.py:420 in invoke                                │
+│                                                                              │
+│   419 │   │   try:                                                           │
+│ ❱ 420 │   │   │   return super().invoke(ctx)                                 │
+│   421 │   │   finally:                                                       │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/click/core.py:2054 in invoke                                    │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/modal/cli/_help.py:420 in invoke                                │
+│                                                                              │
+│   419 │   │   try:                                                           │
+│ ❱ 420 │   │   │   return super().invoke(ctx)                                 │
+│   421 │   │   finally:                                                       │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/click/core.py:2054 in invoke                                    │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/click/core.py:1414 in invoke                                    │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/click/core.py:911 in invoke                                     │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/click/decorators.py:34 in new_func                              │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/modal/cli/run.py:251 in f                                       │
+│                                                                              │
+│   250 │   │   ):                                                             │
+│ ❱ 251 │   │   │   res = inner(args, kwargs)                                  │
+│   252                                                                        │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/modal/cli/run.py:280 in _inner                                  │
+│                                                                              │
+│   279 │   │   if ctx.obj["detach"]:                                          │
+│ ❱ 280 │   │   │   return function.spawn(*args, **click_kwargs).get()         │
+│   281 │   │   else:                                                          │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/modal/_object.py:49 in wrapped                                  │
+│                                                                              │
+│    48 │   │   await self.hydrate()                                           │
+│ ❱  49 │   │   return await method(self, *args, **kwargs)                     │
+│    50                                                                        │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/modal/_functions.py:2450 in get                                 │
+│                                                                              │
+│   2449 │   │   """                                                           │
+│ ❱ 2450 │   │   return await self._invocation().poll_function(timeout=timeout │
+│   2451                                                                       │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/modal/_functions.py:286 in poll_function                        │
+│                                                                              │
+│    285 │   │                                                                 │
+│ ❱  286 │   │   return await _process_result(                                 │
+│    287 │   │   │   response.outputs[0].result, response.outputs[0].data_form │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/modal/_utils/function_utils.py:597 in _process_result           │
+│                                                                              │
+│   596 │   │                                                                  │
+│ ❱ 597 │   │   raise RemoteError(result.exception)                            │
+│   598                                                                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+RemoteError

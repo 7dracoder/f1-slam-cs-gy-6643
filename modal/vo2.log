@@ -1,0 +1,76 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/ts5789/main/ap-vQtjNMvd9svpXlrAXG0HHh
+✓ Created objects.
+├── ✓ Uploaded 
+│   /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/f1/modal/vo2.py
+├── ✓ Uploaded PythonPackage:vo
+├── ✓ Created Function infer.
+└── ✓ Created Function train.
+pairs 2337276
+/root/vo2.py:79: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  if st % 1000 == 0: print(ep, st, steps, float(loss), round(time.time() - t0), flush=True)
+0 1000 36519 0.15363644063472748 143
+0 2000 36519 0.12981288135051727 282
+0 3000 36519 0.1433822512626648 421
+0 4000 36519 0.14995962381362915 560
+0 5000 36519 0.14757828414440155 700
+0 6000 36519 0.13887786865234375 839
+0 7000 36519 0.11566033959388733 979
+0 8000 36519 0.13549184799194336 1118
+0 9000 36519 0.11017858982086182 1258
+0 10000 36519 0.14286109805107117 1398
+0 11000 36519 0.13137340545654297 1538
+0 12000 36519 0.1368115246295929 1677
+0 13000 36519 0.12573085725307465 1817
+0 14000 36519 0.12875321507453918 1956
+0 15000 36519 0.11239925026893616 2096
+0 16000 36519 0.1591600626707077 2236
+0 17000 36519 0.11875934898853302 2375
+[modal-client] 2026-12-07T16:07:56+0000 Received a cancellation signal while processing input ('in-01M98HTM9VADNTA8JTAKMPZRS5:1796657205564-0',)
+[modal-client] 2026-12-07T16:07:57+0000 Successfully canceled input ('in-01M98HTM9VADNTA8JTAKMPZRS5:1796657205564-0',)
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/f1/modal/vo2.py:110 in │
+│ main                                                                         │
+│                                                                              │
+│   109 │   t = pd.read_csv("../train.csv"); ho = list(t.clip_id.sample(1500,  │
+│ ❱ 110 │   print(train.remote(ho, epochs))                                    │
+│   111 │   ids = list(pd.read_csv("../sample_submission.csv").clip_id)        │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/modal/_object.py:49 in wrapped                                  │
+│                                                                              │
+│    48 │   │   await self.hydrate()                                           │
+│ ❱  49 │   │   return await method(self, *args, **kwargs)                     │
+│    50                                                                        │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/modal/_functions.py:2106 in remote                              │
+│                                                                              │
+│   2105 │   │                                                                 │
+│ ❱ 2106 │   │   return await self._call_function(args, kwargs)                │
+│   2107                                                                       │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/modal/_functions.py:2041 in _call_function                      │
+│                                                                              │
+│   2040 │   │                                                                 │
+│ ❱ 2041 │   │   return await invocation.run_function()                        │
+│   2042                                                                       │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/modal/_functions.py:434 in run_function                         │
+│                                                                              │
+│    433 │   │   │   if await_response.output.result.status in TERMINAL_STATUS │
+│ ❱  434 │   │   │   │   return await _process_result(                         │
+│    435 │   │   │   │   │   await_response.output.result, await_response.outp │
+│                                                                              │
+│ /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/.venv/lib/python3.14/s │
+│ ite-packages/modal/_utils/function_utils.py:597 in _process_result           │
+│                                                                              │
+│   596 │   │                                                                  │
+│ ❱ 597 │   │   raise RemoteError(result.exception)                            │
+│   598                                                                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+RemoteError: Function call was cancelled by user or a failure.

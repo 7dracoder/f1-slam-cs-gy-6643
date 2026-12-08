@@ -1,0 +1,84 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/ts5789/main/ap-QQRYgQUPDumoGZIVMxhNXw
+✓ Created objects.
+├── ✓ Uploaded 
+│   /Users/tanmaysahu/.kiro/crew/workspace-member-cv-work/f1/modal/vo.py
+├── ✓ Created Function train.
+└── ✓ Created Function infer.
+pairs 1196118
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/root/vo.py:89: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(); st = 0; t0 = time.time()
+/root/vo.py:99: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  if st % 500 == 0: print(ep, st, steps, float(loss), round(time.time() - t0), flush=True)
+0 500 28034 0.19469670951366425 69
+0 1000 28034 0.1826796531677246 135
+0 1500 28034 0.17218486964702606 201
+0 2000 28034 0.14854520559310913 267
+0 2500 28034 0.18778209388256073 332
+0 3000 28034 0.1888422966003418 398
+0 3500 28034 0.2649516761302948 464
+0 4000 28034 0.1802169382572174 530
+0 4500 28034 0.15424823760986328 596
+0 5000 28034 0.1740788221359253 661
+0 5500 28034 0.17948588728904724 728
+0 6000 28034 0.17489728331565857 794
+0 6500 28034 0.18964871764183044 860
+0 7000 28034 0.18675830960273743 926
+0 7500 28034 0.20122253894805908 992
+0 8000 28034 0.17254990339279175 1058
+0 8500 28034 0.14958827197551727 1124
+0 9000 28034 0.16208967566490173 1191
+1 9500 28034 0.17467987537384033 1264
+1 10000 28034 0.17633144557476044 1330
+1 10500 28034 0.17199385166168213 1396
+1 11000 28034 0.18150219321250916 1462
+1 11500 28034 0.1988314837217331 1528
+1 12000 28034 0.15218867361545563 1594
+1 12500 28034 0.13478590548038483 1661
+1 13000 28034 0.16981643438339233 1727
+1 13500 28034 0.18184450268745422 1793
+1 14000 28034 0.18604815006256104 1859
+1 14500 28034 0.13611948490142822 1925
+1 15000 28034 0.1471717655658722 1991
+1 15500 28034 0.16782569885253906 2057
+1 16000 28034 0.16151566803455353 2123
+1 16500 28034 0.17715996503829956 2189
+1 17000 28034 0.19007162749767303 2255
+1 17500 28034 0.16922365128993988 2321
+1 18000 28034 0.14350539445877075 2388
+1 18500 28034 0.16949814558029175 2454
+2 19000 28034 0.15629640221595764 2527
+2 19500 28034 0.15099689364433289 2594
+2 20000 28034 0.15247690677642822 2660
+2 20500 28034 0.1621217280626297 2726
+2 21000 28034 0.14488941431045532 2793
+2 21500 28034 0.32252541184425354 2859
+2 22000 28034 0.1447746753692627 2925
+2 22500 28034 0.16206340491771698 2991
+2 23000 28034 0.1475115865468979 3057
+2 23500 28034 0.1636834740638733 3124
+2 24000 28034 0.16169902682304382 3190
+2 24500 28034 0.16923509538173676 3256
+2 25000 28034 0.1591065526008606 3322
+2 25500 28034 0.13532786071300507 3388
+2 26000 28034 0.1577942967414856 3454
+2 26500 28034 0.17998318374156952 3521
+2 27000 28034 0.156967431306839 3587
+2 27500 28034 0.1722107231616974 3653
+2 28000 28034 0.15369433164596558 3719
+28032
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1305, 1305, 1305, 1305, 1305, 1305, 1305, 1305, 1500]
+✓ App completed. View run at 
+https://modal.com/apps/ts5789/main/ap-QQRYgQUPDumoGZIVMxhNXw
