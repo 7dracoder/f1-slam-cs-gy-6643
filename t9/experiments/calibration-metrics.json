@@ -1,0 +1,18 @@
+{
+  "original": {
+    "mean_span_error_m": 12.575634643554688,
+    "path_score": 0.9398132767196259
+  },
+  "median ensemble": {
+    "mean_span_error_m": 12.502842249552408,
+    "path_score": 0.9402802707582295
+  },
+  "calibrated": {
+    "mean_span_error_m": 12.05507846477189,
+    "path_score": 0.9372330817906468
+  },
+  "half calibration": {
+    "mean_span_error_m": 11.717173771405362,
+    "path_score": 0.9395606363575959
+  }
+}

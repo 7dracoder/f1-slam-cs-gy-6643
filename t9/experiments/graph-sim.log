@@ -1,0 +1,14 @@
+WARN `--no-project` was provided, but no project was found
+Downloading llvmlite (38.7MiB)
+Downloading numba (2.6MiB)
+Downloading numpy (4.9MiB)
+Downloading scipy (19.5MiB)
+ Downloaded numba
+ Downloaded numpy
+ Downloaded scipy
+ Downloaded llvmlite
+Installed 7 packages in 78ms
+Found 390 links across 121 of 125 clips
+/Volumes/T9/f1-work/experiments/graph-sim-0.0.pkl
+/Volumes/T9/f1-work/experiments/graph-sim-0.7.pkl
+/Volumes/T9/f1-work/experiments/graph-sim-1.5.pkl

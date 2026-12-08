@@ -1,0 +1,10 @@
+WARN `--no-project` was provided, but no project was found
+count    10440.000000
+mean         0.446337
+std          0.323465
+min          0.000000
+25%          0.000000
+50%          0.587065
+75%          0.714523
+max          0.962640
+Name: retrieval_confidence, dtype: float64

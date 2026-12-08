@@ -1,0 +1,65 @@
+✓ Initialized. View run at 
+https://modal.com/apps/ts5789/main/ap-QrpAI2yRyWDX29yJRHbyrE
+Building image im-DjGdQgQQaBXbK95vNRFFSe
+
+=> Step 0: FROM base
+
+=> Step 1: RUN python -m pip install numpy opencv-python-headless pandas
+Looking in indexes: http://pypi-mirror.modal.local:5555/simple
+Collecting numpy
+  Downloading http://pypi-mirror.modal.local:5555/simple/numpy/numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting opencv-python-headless
+  Downloading http://pypi-mirror.modal.local:5555/simple/opencv-python-headless/opencv_python_headless-5.1.0.95-cp37-abi3-manylinux_2_28_x86_64.whl.metadata (20 kB)
+Collecting pandas
+  Downloading http://pypi-mirror.modal.local:5555/simple/pandas/pandas-3.1.2-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+Collecting python-dateutil>=2.9.0 (from pandas)
+  Downloading http://pypi-mirror.modal.local:5555/simple/python-dateutil/python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting tzdata (from python-dateutil>=2.9.0->pandas)
+  Downloading http://pypi-mirror.modal.local:5555/simple/tzdata/tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/numpy/numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 353.9 MB/s eta 0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/opencv-python-headless/opencv_python_headless-5.1.0.95-cp37-abi3-manylinux_2_28_x86_64.whl (63.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 63.7/63.7 MB 321.3 MB/s eta 0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/pandas/pandas-3.1.2-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 238.4 MB/s eta 0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/python-dateutil/python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/tzdata/tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: tzdata, numpy, python-dateutil, opencv-python-headless, pandas
+
+Successfully installed numpy-2.5.5 opencv-python-headless-5.1.0.95 pandas-3.1.2 python-dateutil-4.0.0 tzdata-2026.6
+
+[notice] A new release of pip is available: 25.1.1 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+Saving image...
+Image saved, took 1.19s
+
+Built image im-DjGdQgQQaBXbK95vNRFFSe in 17.57s
+
+
+Building image im-eY7YUaLO6TXGjsLEU1ecKc
+
+=> Step 0: FROM base
+
+=> Step 1: ENV OPENBLAS_NUM_THREADS=1
+Saving image...
+Image saved, took 2.12s
+
+Built image im-eY7YUaLO6TXGjsLEU1ecKc in 2.97s
+
+
+✓ Created objects.
+├── 🔨 Created mount /Users/tanmaysahu/f1-slam/modal_flow_features.py
+├── 🔨 Created function extract.
+└── 🔨 Created function extract_split.
+train 0 9
+train 20 195
+train 40 400
+train 60 608
+train 80 788
+train 100 988
+train 120 1193
+train 140 1397
+1500
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/ts5789/main/ap-QrpAI2yRyWDX29yJRHbyrE

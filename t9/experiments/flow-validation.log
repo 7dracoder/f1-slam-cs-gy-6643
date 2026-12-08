@@ -1,0 +1,16 @@
+✓ Initialized. View run at 
+https://modal.com/apps/ts5789/main/ap-q5Iv3HlDvMp6fwV0oUIrJP
+✓ Created objects.
+├── 🔨 Created mount /Users/tanmaysahu/f1-slam/modal_flow_features.py
+├── 🔨 Created function extract.
+└── 🔨 Created function extract_split.
+validation 0 100
+validation 20 2100
+validation 40 4100
+validation 60 6100
+validation 80 8100
+validation 100 10100
+10440
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/ts5789/main/ap-q5Iv3HlDvMp6fwV0oUIrJP

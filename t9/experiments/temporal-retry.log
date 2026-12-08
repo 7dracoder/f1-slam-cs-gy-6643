@@ -1,0 +1,18 @@
+✓ Initialized. View run at 
+https://modal.com/apps/ts5789/main/ap-QfxusdS0YyqifssYIWPUOx
+✓ Created objects.
+├── 🔨 Created mount /Users/tanmaysahu/f1-slam/modal_temporal_motion.py
+├── 🔨 Created mount /Users/tanmaysahu/f1-slam/train.csv
+├── 🔨 Created mount PythonPackage:odometry_calibration
+└── 🔨 Created function train.
+validated fold 1 ['2025_abu_dhabi', '2025_belgian', '2025_hungarian', '2025_monaco']
+validated fold 2 ['2025_australian', '2025_british', '2025_italian', '2025_qatar']
+validated fold 3 ['2025_austrian', '2025_canadian', '2025_japanese', '2025_singapore']
+validated fold 4 ['2025_azerbaijan', '2025_chinese', '2025_las_vegas', '2025_spanish']
+validated fold 5 ['2025_bahrain', '2025_emilia-romagna', '2025_mexico_city', '2025_united_states']
+mean span error, path score {0.0: [12.502842249552408, 0.9402802707582301], 0.5: [12.115621597290039, 0.9406259682297436], 1.0: [13.128818522135417, 0.9397126266079348]}
+{0.0: [12.502842249552408, 0.9402802707582301], 0.5: [12.115621597290039, 0.9406259682297436], 1.0: [13.128818522135417, 0.9397126266079348]}
+Stopping app - local entrypoint completed.
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/ts5789/main/ap-QfxusdS0YyqifssYIWPUOx

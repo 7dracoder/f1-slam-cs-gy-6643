@@ -1,0 +1,351 @@
+✓ Initialized. View run at 
+https://modal.com/apps/ts5789/main/ap-HL4OL37f67xjQaCgFAdJvD
+✓ Created objects.
+├── 🔨 Created mount /Users/tanmaysahu/f1-slam/modal_temporal_motion.py
+├── 🔨 Created mount /Users/tanmaysahu/f1-slam/train.csv
+├── 🔨 Created mount PythonPackage:odometry_calibration
+└── 🔨 Created function train.
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 904, in handle_user_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 353, in main
+    service = import_single_function_service(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/user_code_imports.py", line 475, in import_single_function_service
+    module = importlib.import_module(function_def.module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/root/modal_temporal_motion.py", line 6, in <module>
+    from modal_place_head import image, volume
+ModuleNotFoundError: No module named 'modal_place_head'
+Function fu-EGFENR4WBWutQw9eB4dFNY failed during startup.
+Runner failed with exception: ModuleNotFoundError("No module named 'modal_place_head'")
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 904, in handle_user_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 353, in main
+    service = import_single_function_service(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/user_code_imports.py", line 475, in import_single_function_service
+    module = importlib.import_module(function_def.module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/root/modal_temporal_motion.py", line 6, in <module>
+    from modal_place_head import image, volume
+ModuleNotFoundError: No module named 'modal_place_head'
+Function fu-EGFENR4WBWutQw9eB4dFNY failed during startup.
+Runner failed with exception: ModuleNotFoundError("No module named 'modal_place_head'")
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 904, in handle_user_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 353, in main
+    service = import_single_function_service(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/user_code_imports.py", line 475, in import_single_function_service
+    module = importlib.import_module(function_def.module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/root/modal_temporal_motion.py", line 6, in <module>
+    from modal_place_head import image, volume
+ModuleNotFoundError: No module named 'modal_place_head'
+Function fu-EGFENR4WBWutQw9eB4dFNY failed during startup.
+Runner failed with exception: ModuleNotFoundError("No module named 'modal_place_head'")
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 904, in handle_user_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 353, in main
+    service = import_single_function_service(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/user_code_imports.py", line 475, in import_single_function_service
+    module = importlib.import_module(function_def.module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/root/modal_temporal_motion.py", line 6, in <module>
+    from modal_place_head import image, volume
+ModuleNotFoundError: No module named 'modal_place_head'
+Function fu-EGFENR4WBWutQw9eB4dFNY failed during startup.
+Runner failed with exception: ModuleNotFoundError("No module named 'modal_place_head'")
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 904, in handle_user_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 353, in main
+    service = import_single_function_service(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/user_code_imports.py", line 475, in import_single_function_service
+    module = importlib.import_module(function_def.module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/root/modal_temporal_motion.py", line 6, in <module>
+    from modal_place_head import image, volume
+ModuleNotFoundError: No module named 'modal_place_head'
+Function fu-EGFENR4WBWutQw9eB4dFNY failed during startup.
+Runner failed with exception: ModuleNotFoundError("No module named 'modal_place_head'")
+Traceback (most recent call last):
+Function fu-EGFENR4WBWutQw9eB4dFNY failed during startup.
+Runner failed with exception: ModuleNotFoundError("No module named 'modal_place_head'")
+  File "/pkg/modal/_runtime/container_io_manager.py", line 904, in handle_user_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 353, in main
+    service = import_single_function_service(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/user_code_imports.py", line 475, in import_single_function_service
+    module = importlib.import_module(function_def.module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/root/modal_temporal_motion.py", line 6, in <module>
+    from modal_place_head import image, volume
+ModuleNotFoundError: No module named 'modal_place_head'
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 904, in handle_user_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 353, in main
+    service = import_single_function_service(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/user_code_imports.py", line 475, in import_single_function_service
+    module = importlib.import_module(function_def.module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/root/modal_temporal_motion.py", line 6, in <module>
+    from modal_place_head import image, volume
+ModuleNotFoundError: No module named 'modal_place_head'
+Function fu-EGFENR4WBWutQw9eB4dFNY failed during startup.
+Runner failed with exception: ModuleNotFoundError("No module named 'modal_place_head'")
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 904, in handle_user_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 353, in main
+    service = import_single_function_service(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/user_code_imports.py", line 475, in import_single_function_service
+    module = importlib.import_module(function_def.module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/root/modal_temporal_motion.py", line 6, in <module>
+    from modal_place_head import image, volume
+ModuleNotFoundError: No module named 'modal_place_head'
+Function fu-EGFENR4WBWutQw9eB4dFNY failed during startup.
+Runner failed with exception: ModuleNotFoundError("No module named 'modal_place_head'")
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 904, in handle_user_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 353, in main
+    service = import_single_function_service(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/user_code_imports.py", line 475, in import_single_function_service
+    module = importlib.import_module(function_def.module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/root/modal_temporal_motion.py", line 6, in <module>
+    from modal_place_head import image, volume
+ModuleNotFoundError: No module named 'modal_place_head'
+Function fu-EGFENR4WBWutQw9eB4dFNY failed during startup.
+Runner failed with exception: ModuleNotFoundError("No module named 'modal_place_head'")
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 904, in handle_user_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 353, in main
+    service = import_single_function_service(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/user_code_imports.py", line 475, in import_single_function_service
+    module = importlib.import_module(function_def.module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/root/modal_temporal_motion.py", line 6, in <module>
+    from modal_place_head import image, volume
+ModuleNotFoundError: No module named 'modal_place_head'
+Function fu-EGFENR4WBWutQw9eB4dFNY failed during startup.
+Runner failed with exception: ModuleNotFoundError("No module named 'modal_place_head'")
+Traceback (most recent call last):
+Function fu-EGFENR4WBWutQw9eB4dFNY failed during startup.
+  File "/pkg/modal/_runtime/container_io_manager.py", line 904, in handle_user_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 353, in main
+    service = import_single_function_service(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/user_code_imports.py", line 475, in import_single_function_service
+    module = importlib.import_module(function_def.module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/root/modal_temporal_motion.py", line 6, in <module>
+    from modal_place_head import image, volume
+ModuleNotFoundError: No module named 'modal_place_head'
+Runner failed with exception: ModuleNotFoundError("No module named 'modal_place_head'")
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 904, in handle_user_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 353, in main
+    service = import_single_function_service(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/user_code_imports.py", line 475, in import_single_function_service
+    module = importlib.import_module(function_def.module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/root/modal_temporal_motion.py", line 6, in <module>
+    from modal_place_head import image, volume
+ModuleNotFoundError: No module named 'modal_place_head'
+Function fu-EGFENR4WBWutQw9eB4dFNY failed during startup.
+Runner failed with exception: ModuleNotFoundError("No module named 'modal_place_head'")
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 904, in handle_user_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 353, in main
+    service = import_single_function_service(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/user_code_imports.py", line 475, in import_single_function_service
+    module = importlib.import_module(function_def.module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/root/modal_temporal_motion.py", line 6, in <module>
+    from modal_place_head import image, volume
+ModuleNotFoundError: No module named 'modal_place_head'
+Function modal_temporal_motion.train is crash-looping: containers are repeatedly failing to start.
+Function fu-EGFENR4WBWutQw9eB4dFNY failed during startup.
+Runner failed with exception: ModuleNotFoundError("No module named 'modal_place_head'")
+Stopping app - user stopped from CLI.
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/tanmaysahu/f1-slam/modal_temporal_motion.py:168 in main               │
+│                                                                              │
+│   167                                                                        │
+│ ❱ 168 @app.local_entrypoint()                                                │
+│   169 def main():                                                            │
+│                                                                              │
+│ /Users/tanmaysahu/.local/share/uv/tools/perseus/lib/python3.12/site-packages │
+│ /modal/_object.py:46 in wrapped                                              │
+│                                                                              │
+│    45 │   │   await self.hydrate()                                           │
+│ ❱  46 │   │   return await method(self, *args, **kwargs)                     │
+│    47                                                                        │
+│                                                                              │
+│ /Users/tanmaysahu/.local/share/uv/tools/perseus/lib/python3.12/site-packages │
+│ /modal/_functions.py:1696 in remote                                          │
+│                                                                              │
+│   1695 │   │                                                                 │
+│ ❱ 1696 │   │   return await self._call_function(args, kwargs)                │
+│   1697                                                                       │
+│                                                                              │
+│ /Users/tanmaysahu/.local/share/uv/tools/perseus/lib/python3.12/site-packages │
+│ /modal/_functions.py:1640 in _call_function                                  │
+│                                                                              │
+│   1639 │   │                                                                 │
+│ ❱ 1640 │   │   return await invocation.run_function()                        │
+│   1641                                                                       │
+│                                                                              │
+│ /Users/tanmaysahu/.local/share/uv/tools/perseus/lib/python3.12/site-packages │
+│ /modal/_functions.py:474 in run_function                                     │
+│                                                                              │
+│    473 │   │   │   if await_response.output.result.status in TERMINAL_STATUS │
+│ ❱  474 │   │   │   │   return await _process_result(                         │
+│    475 │   │   │   │   │   await_response.output.result, await_response.outp │
+│                                                                              │
+│ /Users/tanmaysahu/.local/share/uv/tools/perseus/lib/python3.12/site-packages │
+│ /modal/_utils/function_utils.py:550 in _process_result                       │
+│                                                                              │
+│   549 │   │                                                                  │
+│ ❱ 550 │   │   raise RemoteError(result.exception)                            │
+│   551                                                                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+RemoteError

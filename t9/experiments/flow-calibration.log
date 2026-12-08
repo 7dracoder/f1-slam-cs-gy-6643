@@ -1,0 +1,33 @@
+✓ Initialized. View run at 
+https://modal.com/apps/ts5789/main/ap-YF3quDLPrKF7LIqfwxIaXt
+✓ Created objects.
+├── 🔨 Created mount /Users/tanmaysahu/f1-slam/odometry_calibration.py
+├── 🔨 Created mount /Users/tanmaysahu/f1-slam/train.csv
+└── 🔨 Created function calibrate.
+held-out circuits ['2025_austrian', '2025_qatar', '2025_spanish']
+held-out circuits ['2025_australian', '2025_las_vegas', '2025_mexico_city']
+held-out circuits ['2025_abu_dhabi', '2025_azerbaijan', '2025_chinese', '2025_emilia-romagna', '2025_italian']
+held-out circuits ['2025_belgian', '2025_british', '2025_singapore', '2025_united_states']
+held-out circuits ['2025_bahrain', '2025_canadian', '2025_hungarian', '2025_japanese', '2025_monaco']
+{
+  "original": {
+    "mean_span_error_m": 12.575634643554688,
+    "path_score": 0.9398132767196257
+  },
+  "median ensemble": {
+    "mean_span_error_m": 12.502842249552408,
+    "path_score": 0.9402802707582295
+  },
+  "calibrated": {
+    "mean_span_error_m": 11.327408736478663,
+    "path_score": 0.9363210853881225
+  },
+  "half calibration": {
+    "mean_span_error_m": 11.476613558465665,
+    "path_score": 0.9391449320242077
+  }
+}
+{'original': {'mean_span_error_m': 12.575634643554688, 'path_score': 0.9398132767196257}, 'median ensemble': {'mean_span_error_m': 12.502842249552408, 'path_score': 0.9402802707582295}, 'calibrated': {'mean_span_error_m': 11.327408736478663, 'path_score': 0.9363210853881225}, 'half calibration': {'mean_span_error_m': 11.476613558465665, 'path_score': 0.9391449320242077}}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/ts5789/main/ap-YF3quDLPrKF7LIqfwxIaXt

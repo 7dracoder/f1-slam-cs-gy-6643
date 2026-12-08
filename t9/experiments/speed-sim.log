@@ -1,0 +1,5 @@
+WARN `--no-project` was provided, but no project was found
+2025_british speed coverage 0.453
+2025_hungarian speed coverage 0.395
+2025_spanish speed coverage 0.59
+Placement changes > 35 m: 2

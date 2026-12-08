@@ -1,0 +1,98 @@
+✓ Initialized. View run at 
+https://modal.com/apps/ts5789/main/ap-nITanNIm1AmcBOK2hTx1iB
+Building image im-PB42V0JSgDFZSiL2Nv9W68
+
+=> Step 0: FROM base
+
+=> Step 1: RUN python -m pip install joblib numpy pandas scikit-learn scipy
+Looking in indexes: http://pypi-mirror.modal.local:5555/simple
+Collecting joblib
+  Downloading http://pypi-mirror.modal.local:5555/simple/joblib/joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting numpy
+  Downloading http://pypi-mirror.modal.local:5555/simple/numpy/numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting pandas
+  Downloading http://pypi-mirror.modal.local:5555/simple/pandas/pandas-3.1.2-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+Collecting scikit-learn
+  Downloading http://pypi-mirror.modal.local:5555/simple/scikit-learn/scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.3 kB)
+Collecting scipy
+  Downloading http://pypi-mirror.modal.local:5555/simple/scipy/scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting cloudpickle>=3.0 (from joblib)
+  Downloading http://pypi-mirror.modal.local:5555/simple/cloudpickle/cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Collecting python-dateutil>=2.9.0 (from pandas)
+  Downloading http://pypi-mirror.modal.local:5555/simple/python-dateutil/python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting narwhals>=2.0.1 (from scikit-learn)
+  Downloading http://pypi-mirror.modal.local:5555/simple/narwhals/narwhals-2.30.0-py3-none-any.whl.metadata (15 kB)
+Collecting threadpoolctl>=3.5.0 (from scikit-learn)
+  Downloading http://pypi-mirror.modal.local:5555/simple/threadpoolctl/threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+Collecting tzdata (from python-dateutil>=2.9.0->pandas)
+  Downloading http://pypi-mirror.modal.local:5555/simple/tzdata/tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/joblib/joblib-1.6.0-py3-none-any.whl (306 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/numpy/numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 614.6 MB/s eta 0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/pandas/pandas-3.1.2-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 768.5 MB/s eta 0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/scikit-learn/scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.2/9.2 MB 788.9 MB/s eta 0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/scipy/scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 186.8 MB/s eta 0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/cloudpickle/cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/narwhals/narwhals-2.30.0-py3-none-any.whl (510 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/python-dateutil/python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/threadpoolctl/threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/tzdata/tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: tzdata, threadpoolctl, numpy, narwhals, cloudpickle, scipy, python-dateutil, joblib, scikit-learn, pandas
+
+Successfully installed cloudpickle-3.1.3 joblib-1.6.0 narwhals-2.30.0 numpy-2.5.5 pandas-3.1.2 python-dateutil-4.0.0 scikit-learn-1.9.1 scipy-1.18.1 threadpoolctl-3.8.0 tzdata-2026.6
+
+[notice] A new release of pip is available: 25.1.1 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+Saving image...
+Image saved, took 3.83s
+
+Built image im-PB42V0JSgDFZSiL2Nv9W68 in 34.97s
+
+
+Building image im-Nw7gibIDXvpDzEiqOTPsPB
+
+=> Step 0: FROM base
+
+=> Step 1: ENV OMP_NUM_THREADS=6
+
+=> Step 2: ENV OPENBLAS_NUM_THREADS=1
+Saving image...
+Image saved, took 996.01ms
+
+Built image im-Nw7gibIDXvpDzEiqOTPsPB in 1.81s
+
+
+✓ Created objects.
+├── 🔨 Created mount /Users/tanmaysahu/f1-slam/odometry_calibration.py
+├── 🔨 Created mount /Users/tanmaysahu/f1-slam/train.csv
+└── 🔨 Created function calibrate.
+held-out circuits ['2025_austrian', '2025_qatar', '2025_spanish']
+held-out circuits ['2025_australian', '2025_las_vegas', '2025_mexico_city']
+held-out circuits ['2025_abu_dhabi', '2025_azerbaijan', '2025_chinese', '2025_emilia-romagna', '2025_italian']
+held-out circuits ['2025_belgian', '2025_british', '2025_singapore', '2025_united_states']
+held-out circuits ['2025_bahrain', '2025_canadian', '2025_hungarian', '2025_japanese', '2025_monaco']
+{
+  "original": {
+    "mean_span_error_m": 12.575634643554688,
+    "path_score": 0.9398132767196259
+  },
+  "median ensemble": {
+    "mean_span_error_m": 12.502842249552408,
+    "path_score": 0.9402802707582295
+  },
+  "calibrated": {
+    "mean_span_error_m": 12.05507846477189,
+    "path_score": 0.9372330817906468
+  },
+  "half calibration": {
+    "mean_span_error_m": 11.717173771405362,
+    "path_score": 0.9395606363575959
+  }
+}
+{'original': {'mean_span_error_m': 12.575634643554688, 'path_score': 0.9398132767196259}, 'median ensemble': {'mean_span_error_m': 12.502842249552408, 'path_score': 0.9402802707582295}, 'calibrated': {'mean_span_error_m': 12.05507846477189, 'path_score': 0.9372330817906468}, 'half calibration': {'mean_span_error_m': 11.717173771405362, 'path_score': 0.9395606363575959}}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/ts5789/main/ap-nITanNIm1AmcBOK2hTx1iB
