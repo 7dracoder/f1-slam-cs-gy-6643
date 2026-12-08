@@ -107,8 +107,8 @@ RAFT flow yaw/speed, flow-feature VO, road-crop VO, raceline heading model, plac
 
 ## Big files (Google Drive)
 
-Folder: **`F1-SLAM-CS-GY-6643-artifacts`** (My Drive). Share link: `<ADD LINK HERE>`.
-`MANIFEST.txt` there lists the size and md5 of each file.
+Folder: **`F1-SLAM-CS-GY-6643-artifacts`** — [open in Google Drive](https://drive.google.com/drive/folders/15BOtvMmJkLE5ZiQxupq-fllpiF9CBGGl).
+`MANIFEST.txt` there lists the size and md5 of each file (19 files, 5.5 GB). Rebuild emb2: `cat t9__emb2_val.tar.part_a* | tar -xf -`.
 
 | file | size | what |
 |---|---|---|
